@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Template projects (N30):** project generation is import-safe and has engine-free regression tests for
+  template exclusions, renames, shared content packs, redirects and project descriptors.
+
 - **Packaged builds:** `ue.py package --run` starts the packaged game (the real binary, not the launcher stub), waits
   until its map is in play or an `--until` line shows in its log, takes a screenshot of its window, closes it as a
   player would and reports error lines, a crash (with its call stack and crash report) or an early exit; `--no-build`

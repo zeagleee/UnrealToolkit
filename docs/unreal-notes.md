@@ -340,6 +340,9 @@ Seen on 5.6 between 2026-10 and 2026-11 unless noted.
 - **New C++ project without the editor UI:** `scripts/new_from_template.py`. The editor's new-project path
   (`GameProjectUtils`) also writes `r.Substrate=True`, virtual shadow maps, Lumen and distance fields; set your
   renderer settings before the first launch so shaders compile once.
+  The engine-free N30 tests use a synthetic template to check the file transformations and command-line entry
+  point; the script used to read command-line arguments and copy files on import, so the generator now runs
+  only when called. These tests do not launch Unreal Engine.
 - **One File Per Actor on a non-partitioned level:** `LevelEditorSubsystem.new_level(path, False)` makes the level
   without it, and Python can't reach `ULevel`. Call `ULevel::ConvertAllActorsToPackaging(true)` from a small
   BlueprintCallable in your game module (body under `WITH_EDITOR`).

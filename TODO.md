@@ -276,7 +276,7 @@ imported outside it, except `editor/scenario.py`. Code in `uetk/` and `ue.py` is
 - [ ] **N25. Tests for `uetk/bridge.py`** ([#13](https://github.com/zeagleee/UnrealToolkit/issues/13)): `Bridge.state`
   and `Bridge.call` against a thread playing the editor: responses, progress, timeouts and cancelling.
 - [ ] **N26. macOS and Python 3.14 in CI** ([#14](https://github.com/zeagleee/UnrealToolkit/issues/14)).
-- [ ] **N30. Tests for `scripts/new_from_template.py`** ([#18](https://github.com/zeagleee/UnrealToolkit/issues/18)):
+- [x] **N30. Tests for `scripts/new_from_template.py`** ([#18](https://github.com/zeagleee/UnrealToolkit/issues/18)):
   its work moved into functions behind a `main(argv)`, then tested on a fake template.
 
 ### Toolkit
